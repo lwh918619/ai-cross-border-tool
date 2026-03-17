@@ -1,0 +1,128 @@
+﻿[
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-title",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-description",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-service-talk",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/translate",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/analyze-competitor",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/extract-from-image",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-title",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-description",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-service-talk",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/translate",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/analyze-competitor",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/extract-from-image",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-title",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-description",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/generate-service-talk",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/translate",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/analyze-competitor",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    },
+    {
+        "time":  "2026-03-17T00:43:16",
+        "url":  "http://localhost:3000/api/ai/extract-from-image",
+        "status":  200,
+        "success":  true,
+        "message":  "OK"
+    }
+]

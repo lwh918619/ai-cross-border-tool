@@ -1,0 +1,70 @@
+
+> ai-cross-border-web@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.1.0
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.5.190:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 3.7s
+ ○ Compiling / ...
+ ✓ Compiled /account in 15.7s (715 modules)
+ GET / 200 in 8066ms
+ GET /results 200 in 8076ms
+ GET /account 200 in 7003ms
+ GET /features 200 in 12953ms
+ GET / 200 in 16598ms
+ GET /features 200 in 53ms
+ GET /results 200 in 40ms
+ ○ Compiling /auth ...
+ ✓ Compiled /auth in 786ms (709 modules)
+ GET /auth 200 in 979ms
+ GET /auth 200 in 42ms
+ GET / 200 in 104ms
+ GET / 200 in 41ms
+ ✓ Compiled in 2.3s (725 modules)
+ GET / 200 in 193ms
+ ✓ Compiled in 208ms (348 modules)
+ GET / 200 in 41ms
+ ✓ Compiled in 953ms (712 modules)
+ GET / 200 in 172ms
+ ⨯ ./app/page.tsx
+Error:   [31mx[0m Unexpected token `div`. Expected jsx identifier
+    ,-[[36;1;4mD:\文档\Playground\ai-cross-border-web\app\page.tsx[0m:12:1]
+ [2m 9[0m | 
+ [2m10[0m | export default function HomePage() {
+ [2m11[0m |   return (
+ [2m12[0m |     <div className="page-enter home-page">
+    : [35;1m     ^^^[0m
+ [2m13[0m |       <section className="relative overflow-hidden bg-[#f8f6f1] pb-16 pt-20">
+ [2m14[0m |         <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(255,185,123,0.45),transparent_50%),radial-gradient(circle_at_85%_10%,rgba(111,212,185,0.35),transparent_45%),radial-gradient(circle_at_50%_80%,rgba(106,139,255,0.2),transparent_50%)]" />
+ [2m15[0m |         <div className="relative mx-auto grid w-[92vw] max-w-6xl gap-10 md:grid-cols-[1.1fr_0.9fr]">
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/page.tsx
+ ○ Compiling /_error ...
+ ⨯ ./app/page.tsx
+Error:   [31mx[0m Unexpected token `div`. Expected jsx identifier
+    ,-[[36;1;4mD:\文档\Playground\ai-cross-border-web\app\page.tsx[0m:12:1]
+ [2m 9[0m | 
+ [2m10[0m | export default function HomePage() {
+ [2m11[0m |   return (
+ [2m12[0m |     <div className="page-enter home-page">
+    : [35;1m     ^^^[0m
+ [2m13[0m |       <section className="relative overflow-hidden bg-[#f8f6f1] pb-16 pt-20">
+ [2m14[0m |         <div className="absolute inset-0 bg-[radial-gradient(circle_at_15%_20%,rgba(255,185,123,0.45),transparent_50%),radial-gradient(circle_at_85%_10%,rgba(111,212,185,0.35),transparent_45%),radial-gradient(circle_at_50%_80%,rgba(106,139,255,0.2),transparent_50%)]" />
+ [2m15[0m |         <div className="relative mx-auto grid w-[92vw] max-w-6xl gap-10 md:grid-cols-[1.1fr_0.9fr]">
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./app/page.tsx
+ GET / 500 in 4521ms

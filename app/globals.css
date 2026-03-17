@@ -1,0 +1,22 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './海贸AI-首页优化.css';
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family: var(--font-sans), var(--font-sans-sc), sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display), var(--font-sans-sc), serif;
+}
+
+* {
+  @apply border-border;
+}

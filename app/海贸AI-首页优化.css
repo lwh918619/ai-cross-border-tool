@@ -1,0 +1,180 @@
+/* Home page scoped styles */
+
+/* 1. Entry animations */
+@keyframes homeFadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes homeFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 2. Pulse animation */
+@keyframes homePulseSoft {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(242, 117, 79, 0.35); }
+  50% { box-shadow: 0 0 0 12px rgba(242, 117, 79, 0.02); }
+}
+
+/* 3. Gradient background animation */
+@keyframes homeGradientMove {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* 4. Text gradient animation */
+@keyframes homeTextGradient {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* 5. Skeleton animation */
+@keyframes homeSkeletonLoading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Page entry */
+.home-page.page-enter > * {
+  animation: homeFadeInUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+.home-page.page-enter > *:nth-child(1) { animation-delay: 0.1s; }
+.home-page.page-enter > *:nth-child(2) { animation-delay: 0.2s; }
+.home-page.page-enter > *:nth-child(3) { animation-delay: 0.3s; }
+.home-page.page-enter > *:nth-child(4) { animation-delay: 0.4s; }
+.home-page.page-enter > *:nth-child(5) { animation-delay: 0.5s; }
+
+/* Buttons */
+.home-page button,
+.home-page .btn {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.home-page .bg-primary:hover,
+.home-page button.bg-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(242, 117, 79, 0.35);
+}
+
+.home-page .bg-secondary:hover,
+.home-page .border.border-\[\#e6ddd3\]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border-color: #d8674d !important;
+}
+
+.home-page button:disabled:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Pulse */
+.home-page .pulse-soft {
+  animation: homePulseSoft 2.2s ease-in-out infinite;
+}
+
+/* Cards */
+.home-page .rounded-2xl,
+.home-page .rounded-3xl {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.home-page .rounded-2xl:hover,
+.home-page .rounded-3xl:hover {
+  transform: translateY(-6px);
+}
+
+.home-page .shadow-card {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.home-page .shadow-card:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  border-color: rgba(242, 117, 79, 0.3) !important;
+}
+
+.home-page .rounded-2xl.border.border-\[\#efe6db\]:hover {
+  border-color: #d8674d !important;
+  background: #faf9f7;
+}
+
+/* Gradient border */
+.home-page .gradient-border { position: relative; }
+
+.home-page .gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(135deg, #f79b72, #6fd4b9, #6a8bff);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.home-page .gradient-border:hover::before { opacity: 1; }
+
+.home-page .border.border-primary {
+  box-shadow: 0 0 0 2px rgba(242, 117, 79, 0.2), 0 20px 40px rgba(242, 117, 79, 0.15);
+}
+
+/* Gradient background */
+.home-page .bg-gradient-to-br.from-\[\#f79b72\].to-\[\#6fd4b9\] {
+  background-size: 200% 200%;
+  animation: homeGradientMove 4s ease infinite;
+}
+
+/* Hero title gradient only */
+.home-page .hero-title-gradient {
+  background: linear-gradient(90deg, #f2754f, #f79b72, #6a8bff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  background-size: 200% auto;
+  animation: homeTextGradient 3s ease infinite;
+}
+
+/* Micro interactions */
+.home-page .rounded-full:hover { transform: scale(1.05); }
+
+.home-page .inline-flex.items-center.justify-center.rounded-full:hover {
+  filter: brightness(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home-page.page-enter > * { animation-duration: 0.4s; }
+  .home-page button:hover, .home-page .btn:hover { transform: none; }
+  .home-page .rounded-2xl:hover { transform: none; }
+}
+
+/* Accessibility */
+.home-page button:focus-visible,
+.home-page a:focus-visible {
+  outline: 2px solid #f2754f;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page *, .home-page *::before, .home-page *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Optional skeleton */
+.home-page .skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: homeSkeletonLoading 1.5s infinite;
+}
