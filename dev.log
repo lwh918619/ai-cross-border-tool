@@ -68,3 +68,93 @@ Caused by:
 Import trace for requested module:
 ./app/page.tsx
  GET / 500 in 4521ms
+ GET / 500 in 15ms
+ GET / 500 in 17ms
+ GET / 500 in 20ms
+ ✓ Compiled /_not-found in 917ms (941 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET /_next/static/webpack/5abb5a1dd9966ca2.webpack.hot-update.json 404 in 1045ms
+ GET / 200 in 49ms
+ GET / 200 in 25ms
+ GET / 200 in 2061ms
+ GET /features 200 in 218ms
+ GET / 200 in 1058ms
+ GET / 200 in 222ms
+ ✓ Compiled in 399ms (542 modules)
+ GET / 200 in 37ms
+ ✓ Compiled in 1335ms (937 modules)
+ GET / 200 in 1180ms
+ GET / 200 in 31ms
+ ✓ Compiled in 383ms (542 modules)
+ GET / 200 in 37ms
+ GET /features 200 in 59ms
+ GET / 200 in 47ms
+ ✓ Compiled in 559ms (542 modules)
+ GET / 200 in 48ms
+ ✓ Compiled in 1206ms (952 modules)
+ GET / 200 in 147ms
+ ✓ Compiled in 229ms (542 modules)
+ GET / 200 in 37ms
+ ✓ Compiled in 179ms (542 modules)
+ GET / 200 in 32ms
+ ✓ Compiled in 182ms (542 modules)
+ GET / 200 in 35ms
+ ✓ Compiled in 143ms (542 modules)
+ ✓ Compiled in 138ms (542 modules)
+ GET / 200 in 134ms
+ GET / 200 in 20ms
+ ✓ Compiled in 126ms (542 modules)
+ GET / 200 in 20ms
+ ✓ Compiled in 105ms (542 modules)
+ ✓ Compiled in 488ms (952 modules)
+ GET / 200 in 358ms
+ GET / 200 in 13ms
+ GET / 200 in 13ms
+ ✓ Compiled in 151ms (542 modules)
+ ✓ Compiled in 246ms (952 modules)
+ GET / 200 in 43ms
+ GET / 200 in 17ms
+ GET / 200 in 14ms
+ ✓ Compiled in 603ms (952 modules)
+ GET / 200 in 375ms
+ GET / 200 in 15ms
+ ✓ Compiled in 487ms (937 modules)
+ GET / 200 in 319ms
+ GET / 200 in 13ms
+ ✓ Compiled in 124ms (542 modules)
+ GET / 200 in 34ms
+ GET / 200 in 104ms
+ ✓ Compiled in 233ms (937 modules)
+ GET / 200 in 38ms
+ ✓ Compiled in 302ms (952 modules)
+ GET / 200 in 44ms
+ ✓ Compiled in 625ms (956 modules)
+ GET / 200 in 46ms
+ ✓ Compiled in 322ms (956 modules)
+ GET / 200 in 39ms
+ ✓ Compiled in 747ms (956 modules)
+ GET / 200 in 565ms
+ GET / 200 in 15ms
+ ✓ Compiled in 112ms (544 modules)
+ GET / 200 in 18ms
+ ✓ Compiled in 356ms (941 modules)
+ GET / 200 in 81ms
+ GET / 200 in 16ms
+ ✓ Compiled in 114ms (544 modules)
+ ✓ Compiled in 337ms (941 modules)
+ GET / 200 in 48ms
+ GET / 200 in 24ms
+ GET / 200 in 20ms
+ ✓ Compiled in 138ms (544 modules)
+ ✓ Compiled in 218ms (941 modules)
+ GET / 200 in 45ms
+ GET / 200 in 26ms
+ GET / 200 in 21ms
+ ✓ Compiled in 778ms (956 modules)
+ GET / 200 in 575ms
+ GET / 200 in 19ms
+ ✓ Compiled in 1060ms (941 modules)
+ GET / 200 in 948ms
+ GET / 200 in 38ms
+ GET / 200 in 2111ms
+ GET /features 200 in 111ms
